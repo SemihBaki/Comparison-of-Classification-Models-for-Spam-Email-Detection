@@ -1,0 +1,15 @@
+\section{SONUÇ}
+
+Bu çalışmada, SMS Spam Collection veri seti üzerinde dört farklı makine öğrenmesi algoritmasının spam tespiti başarımı karşılaştırmalı olarak analiz edilmiştir. Elde edilen bulgular şu şekilde özetlenebilir:
+
+\begin{itemize}
+  \item Doğrusal Destek Vektör Makineleri (SVM) modeli \%98,39 doğruluk ve \%93,62 F1-skoru ile en başarılı model olmuştur.
+  \item Lojistik Regresyon için optimum düzenlileştirme parametresi $C$ 10--100 aralığında bulunmuştur.
+  \item Yalın metin temizliği (Yöntem A), stop words kaldırma ve stemming işlemlerinden daha etkili olmuştur.
+  \item CountVectorizer, TF-IDF vektörleştirmeye kıyasla çoğu modelde daha iyi performans göstermiştir.
+  \item Naive Bayes ve Rastgele Orman modelleri yüksek kesinlik değerine ulaşırken, SVM dengeli kesinlik-duyarlılık performansı ile öne çıkmıştır.
+\end{itemize}
+
+Bu çalışma, kısa metinlerin sınıflandırılmasında SVM algoritmasının etkili bir yöntem olduğunu doğrulamaktadır. Ayrıca, ön işleme yöntemlerinin ve öznitelik çıkarım tekniklerinin sınıflandırma başarımı üzerindeki etkisi sistematik olarak analiz edilmiştir.
+
+Gelecek çalışmalarda, daha büyük ve güncel veri setleri kullanılarak derin öğrenme tabanlı yöntemler (BERT, LSTM, CNN) ile karşılaştırma yapılması planlanmaktadır.

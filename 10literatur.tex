@@ -1,0 +1,76 @@
+\section{LİTERATÜR TARAMASI}
+
+Bu bölümde, spam tespiti ve metin sınıflandırma alanında yapılmış akademik çalışmalar incelenmiş ve özetlenmiştir. Literatür taraması kapsamında dokuz adet akademik çalışma detaylı olarak ele alınmıştır.
+
+\subsection{Almeida vd. (2011) — SMS Spam Filtreleme Çalışmalarına Katkılar: Yeni Veri Seti ve Sonuçlar}
+
+Almeida ve arkadaşları \cite{almeida2011}, SMS spam filtreleme alanına katkı sağlamak amacıyla SMS Spam Collection veri setini oluşturmuşlardır. Çalışmada, 5574 adet SMS mesajı toplanarak etiketlenmiş ve çeşitli makine öğrenmesi algoritmaları ile test edilmiştir. Veri seti, Grumbletext web sitesinden, NUS SMS Corpus'tan ve SMS Spam Corpus v.0.1 Big'den derlenen mesajlardan oluşmaktadır. Çalışmada Naive Bayes, SVM ve diğer sınıflandırıcılar karşılaştırılmış, SVM'in en yüksek doğruluğu elde ettiği raporlanmıştır. Bu çalışma, günümüzde SMS spam tespiti alanında en çok kullanılan referans veri setini literatüre kazandırmıştır.
+
+\subsection{Gómez Hidalgo vd. (2006) — İçerik Tabanlı SMS Spam Filtreleme}
+
+Gómez Hidalgo ve arkadaşları \cite{gomez2006}, SMS mesajları için içerik tabanlı bir spam filtreleme yaklaşımı önermişlerdir. Çalışmada, e-posta spam filtrelemede kullanılan yöntemlerin SMS mesajlarına uyarlanması ele alınmıştır. SMS mesajlarının kısa olması, resmi olmayan dil kullanımı ve kısaltmaların fazla olması gibi zorlukların altı çizilmiştir. Araştırmacılar, SVM algoritmasının içerik tabanlı filtrelemede en etkili yöntem olduğunu göstermişlerdir. Bu çalışma, SMS spam filtrelemenin e-posta spam filtrelemeden farklı zorluklar içerdiğini ortaya koyması açısından önemlidir.
+
+\subsection{Cormack vd. (2007) — Kısa Mesajlar İçin Spam Filtreleme}
+
+Cormack ve arkadaşları \cite{cormack2007}, kısa mesajlar için öznitelik mühendisliği yöntemlerini incelemişlerdir. Çalışmada, TF-IDF tabanlı özniteliklerin sınıflandırma başarımını artırdığı belirlenmiştir. Araştırmacılar, geleneksel e-posta spam filtreleme tekniklerinin SMS mesajlarına doğrudan uygulanmasının yetersiz kaldığını ve SMS'e özgü özniteliklerin geliştirilmesi gerektiğini vurgulamışlardır. Çalışma, ACM SIGIR 2007 konferansında sunulmuştur.
+
+\subsection{Shirani-Mehr (2013) — Makine Öğrenmesi Yaklaşımı ile SMS Spam Tespiti}
+
+Shirani-Mehr \cite{shirani2013}, Stanford Üniversitesi CS229 dersi kapsamında yaptığı projede, UCI SMS Spam Collection veri seti üzerinde Naive Bayes, SVM ve k-en yakın komşu (k-NN) algoritmalarını karşılaştırmıştır. Çalışmada, ön işleme aşamasında metin temizliği ve öznitelik çıkarımı yapılmış, ardından farklı sınıflandırıcıların performansı değerlendirilmiştir. Sonuçlar, SVM'in en yüksek doğruluğa ulaştığını ve kısa metin sınıflandırmada etkili olduğunu göstermiştir.
+
+\subsection{Oyeyemi ve Ojo (2023) — Doğal Dil İşleme Kullanarak SMS Spam Tespiti ve Sınıflandırması}
+
+Oyeyemi ve Ojo \cite{oyeyemi2023}, BERT (Bidirectional Encoder Representations from Transformers) dil modelini SVM, Lojistik Regresyon, Naive Bayes, Gradient Boosting ve Rastgele Orman algoritmaları ile entegre ederek kapsamlı bir spam tespit sistemi geliştirmişlerdir. Çalışmada, Naive Bayes + BERT kombinasyonunun %97,31 doğruluk ile en yüksek başarımı elde ettiği ve en hızlı çalışma süresine (0,3 saniye) sahip olduğu raporlanmıştır. Bu çalışma, derin öğrenme tabanlı dil modellerinin spam tespitinde kullanımının etkinliğini göstermesi açısından önemlidir.
+
+\subsection{Vasumathi vd. (2025) — Makine Öğrenmesi Tabanlı SMS Spam Tespiti}
+
+Vasumathi ve arkadaşları \cite{vasumathi2025}, Naive Bayes, SVM ve Rastgele Orman algoritmalarını SMS spam tespitinde karşılaştırmalı olarak analiz etmişlerdir. Çalışmada, birden fazla açık kaynak SMS veri seti birleştirilmiş, veri ön işleme ve öznitelik mühendisliği adımları uygulanmıştır. Deneysel sonuçlar, SVM modelinin en yüksek sınıflandırma başarımına ulaştığını göstermiştir. Araştırmacılar, mobil güvenliğin artırılması ve kullanıcıların dolandırıcılık içerikli mesajlara maruz kalmasının azaltılması açısından bulguların önemli olduğunu vurgulamışlardır.
+
+\subsection{Birthare vd. (2025) — Mobil SMS Spam Tespitinde Makine Öğrenmesi Teknikleri}
+
+Birthare ve arkadaşları \cite{birthare2025}, mobil SMS spam tespiti için farklı makine öğrenmesi tekniklerini karşılaştırmışlardır. Çalışmada, Aşırı Öğrenme Makinesi (Extreme Learning Machine - ELM) yönteminin spam tespitinde geleneksel sinir ağlarına kıyasla daha hızlı eğitim süresi sunduğu ve aşırı öğrenme problemine karşı daha dirençli olduğu gösterilmiştir. Araştırmacılar, ELM'nin tek iterasyon döngüsü ile çalışması sayesinde pratik ve verimli bir spam tespit çözümü sunduğunu belirtmişlerdir.
+
+\subsection{Mansingh vd. (2025) — NLP ve Render Dağıtımı Kullanarak SMS Spam Tespiti}
+
+Mansingh ve arkadaşları \cite{mansingh2025}, tokenizasyon, durma kelimelerinin kaldırılması, kök bulma (stemming) ve TF-IDF öznitelik çıkarımı gibi Doğal Dil İşleme (NLP) tekniklerini kullanarak bir SMS spam tespit sistemi geliştirmişlerdir. Çalışmada Bernoulli Naive Bayes modeli ile %96,42 doğruluk elde edilmiştir. Ayrıca, eğitilen model Render platformu üzerinden web arayüzü ile kullanıma sunulmuş, böylece gerçek zamanlı spam sınıflandırması yapılabilmiştir.
+
+\subsection{Salman vd. (2022) — SMS Dolandırıcılık Tespit Sistemlerinin Ampirik Analizi}
+
+Salman ve arkadaşları \cite{salman2022}, 153.551 SMS'den oluşan geniş bir veri seti üzerinde geleneksel makine öğrenmesi yöntemleri ile derin öğrenme yöntemlerini karşılaştırmışlardır. Çalışma, literatürdeki en büyük açık SMS spam veri setini sunması açısından önemlidir. Araştırmacılar, modellerin düşmanca saldırılara (adversarial attacks) karşı dayanıklılığını da incelemiş ve mevcut yöntemlerin sınırlamalarını ortaya koymuşlardır. Çalışma, spam tespit sistemlerinin güvenlik açıklarını ve iyileştirme fırsatlarını kapsamlı bir şekilde analiz etmiştir.
+
+\subsection{Literatür Özeti}
+
+Tablo \ref{tab:literature_summary}'de incelenen akademik çalışmaların özet karşılaştırması sunulmaktadır.
+
+\begin{table}[!ht]
+    \centering
+    \caption{Literatür Özeti}
+    \resizebox{\textwidth}{!}{%
+    \begin{tabular}{|c|c|c|c|}
+        \hline
+        \textbf{Yazar (Yıl)} & \textbf{Kullanılan Yöntemler} & \textbf{Veri Seti} & \textbf{En İyi Sonuç} \\
+        \hline
+        Almeida vd. (2011) & NB, SVM, Karar Ağacı & SMS Spam Collection (5574) & SVM \\
+        \hline
+        Gómez Hidalgo vd. (2006) & SVM, NB, Karar Ağacı & SMS Spam Corpus & SVM \\
+        \hline
+        Cormack vd. (2007) & TF-IDF + SVM & SMS Spam Corpus & SVM + TF-IDF \\
+        \hline
+        Shirani-Mehr (2013) & NB, SVM, k-NN & SMS Spam Collection (5574) & SVM \\
+        \hline
+        Oyeyemi ve Ojo (2023) & BERT + NB, SVM, LR, RF & SMS Spam Collection & NB+BERT (\%97,31) \\
+        \hline
+        Vasumathi vd. (2025) & NB, SVM, RF & Birleşik SMS & SVM \\
+        \hline
+        Birthare vd. (2025) & ELM, Sinir Ağları & SMS veri seti & ELM \\
+        \hline
+        Mansingh vd. (2025) & Bernoulli NB, RF, SVM & SMS Spam Collection & Bernoulli NB (\%96,42) \\
+        \hline
+        Salman vd. (2022) & ML, DL, Adversarial & 153.551 SMS & Derin Öğrenme \\
+        \hline
+    \end{tabular}%
+    }
+    \label{tab:literature_summary}
+\end{table}
+
+Literatür incelendiğinde, SVM algoritmasının SMS spam tespitinde sıklıkla en yüksek başarımı gösterdiği görülmektedir. Son yıllarda BERT gibi derin öğrenme tabanlı dil modellerinin de yüksek doğruluk oranlarına ulaştığı ancak daha fazla hesaplama kaynağı gerektirdiği gözlemlenmiştir. Bu çalışmada, literatürdeki bulgular ışığında dört farklı sınıflandırma algoritması karşılaştırmalı olarak analiz edilmiştir.

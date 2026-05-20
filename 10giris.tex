@@ -1,0 +1,36 @@
+\section{GİRİŞ}
+
+\subsection{Problemin Tanımı}
+
+Günümüzde elektronik posta (e-posta), bireyler ve kurumlar arasında en yaygın kullanılan iletişim araçlarından biridir. İnternet kullanımının yaygınlaşmasıyla birlikte e-posta trafiği her geçen gün artmakta ve bu durum beraberinde istenmeyen e-posta (spam) sorununu getirmektedir. Spam e-postalar, genellikle reklam, dolandırıcılık, kimlik avı (phishing) veya kötü amaçlı yazılım dağıtımı gibi amaçlarla gönderilen, alıcının isteği dışında iletilen mesajlardır \cite{almeida2011}.
+
+Spam mesajları yalnızca kullanıcıların zamanını ve dikkatini çalmakla kalmaz, aynı zamanda ciddi güvenlik tehditleri oluşturur. Spam filtreleme sistemleri, bu tür mesajların otomatik olarak tespit edilerek ayrıştırılmasını sağlayan kritik araçlardır.
+
+Geleneksel kural tabanlı filtreleme yöntemleri, spam göndericilerinin sürekli olarak yeni teknikler geliştirmesi nedeniyle yetersiz kalmaktadır \cite{gomez2006}. Spam mesajları, içeriklerini ve gönderim desenlerini sürekli değiştirerek mevcut filtreleme mekanizmalarını atlatmaya çalışmaktadır. Bu nedenle, makine öğrenmesi tabanlı sınıflandırma algoritmaları spam tespitinde daha etkili ve uyarlanabilir bir çözüm sunmaktadır \cite{cormack2007}.
+
+\subsection{Çalışmanın Amacı}
+
+Bu çalışmanın temel amacı, metin tabanlı spam tespiti probleminde farklı makine öğrenmesi sınıflandırma algoritmalarının performanslarını karşılaştırmalı olarak analiz etmektir. Bu kapsamda aşağıdaki hedefler belirlenmiştir:
+
+\begin{itemize}
+    \item SMS Spam Collection veri seti üzerinde metin ön işleme yöntemlerinin sınıflandırma başarımına etkisini incelemek.
+    \item CountVectorizer ve TF-IDF olmak üzere iki farklı öznitelik çıkarım tekniğinin performansını karşılaştırmak.
+    \item Naive Bayes, Lojistik Regresyon, Destek Vektör Makineleri (SVM) ve Rastgele Orman algoritmalarının spam tespiti başarımını değerlendirmek.
+    \item Lojistik Regresyon modeli için düzenlileştirme parametresinin (C) optimum değerini belirlemek.
+    \item Elde edilen sonuçlar doğrultusunda spam tespiti için en uygun sınıflandırma modelini önermek.
+\end{itemize}
+
+\subsection{Çalışmanın Önemi}
+
+Spam tespiti, hem bireysel kullanıcılar hem de kurumlar için büyük önem taşıyan bir problemdir. Etkili bir spam filtreleme sistemi:
+
+\begin{itemize}
+    \item Kullanıcıların zaman kaybını önler ve verimliliği artırır.
+    \item Kimlik avı ve dolandırıcılık saldırılarına karşı koruma sağlar.
+    \item Ağ bant genişliği ve depolama kaynaklarının verimli kullanılmasını sağlar.
+    \item Kötü amaçlı yazılımların yayılmasını engeller.
+\end{itemize}
+
+Bu çalışma, farklı makine öğrenmesi algoritmalarının metin sınıflandırma problemindeki başarımlarını sistematik bir şekilde karşılaştırarak, araştırmacılara ve uygulama geliştiricilere hangi modelin hangi koşullarda daha uygun olduğu konusunda rehberlik etmeyi amaçlamaktadır. Ayrıca, ön işleme yöntemleri ve öznitelik çıkarım tekniklerinin sınıflandırma başarımı üzerindeki etkilerinin analiz edilmesi, metin madenciliği alanında çalışan araştırmacılar için yol gösterici niteliktedir.
+
+Çalışma kapsamında elde edilen bulgular, özellikle kısa metinlerin sınıflandırılmasında Destek Vektör Makineleri algoritmasının etkili bir yöntem olduğunu ortaya koymaktadır \cite{shirani2013}. Bu sonuç, gerçek zamanlı spam filtreleme sistemlerinin geliştirilmesinde SVM tabanlı yaklaşımların tercih edilebileceğini göstermektedir.

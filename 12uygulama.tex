@@ -1,0 +1,92 @@
+\section{BULGULAR}
+
+Bu bölümde, eğitilen dört farklı sınıflandırma modelinin performans sonuçları tablo ve grafiklerle sunulmuş, ardından sonuçlar tartışılmıştır.
+
+\subsection{Performans Tablosu}
+
+Dört modelin TF-IDF öznitelikleri ile elde edilen performans sonuçları Tablo~\ref{tab:performans}'da verilmiştir.
+
+\begin{table}[H]
+\centering
+\caption{Model performans karşılaştırması}
+\label{tab:performans}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+\textbf{Model} & \textbf{Doğruluk} & \textbf{Kesinlik} & \textbf{Duyarlılık} & \textbf{F1-Skoru} \\
+\hline
+Naive Bayes           & 0,9632 & 1,0000 & 0,7248 & 0,8405 \\
+\hline
+Lojistik Regresyon    & 0,9677 & 0,9913 & 0,7651 & 0,8636 \\
+\hline
+SVM (LinearSVC)       & \textbf{0,9839} & 0,9925 & \textbf{0,8859} & \textbf{0,9362} \\
+\hline
+Rastgele Orman        & 0,9704 & \textbf{1,0000} & 0,7785 & 0,8755 \\
+\hline
+\end{tabular}
+\end{table}
+
+SVM modeli \%98,39 doğruluk ve \%93,62 F1-skoru ile en başarılı model olmuştur. Naive Bayes ve Rastgele Orman modelleri \%100 kesinlik (precision) değerine ulaşmış ancak düşük duyarlılık (recall) nedeniyle spam mesajlarını daha fazla kaçırmıştır.
+
+Lojistik Regresyon için parametre analizi sonuçları Tablo~\ref{tab:param}'de sunulmuştur.
+
+\begin{table}[H]
+\centering
+\caption{Logistic Regression C parametre analizi}
+\label{tab:param}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+\textbf{C} & \textbf{Doğruluk} & \textbf{Kesinlik} & \textbf{Duyarlılık} & \textbf{F1-Skoru} \\
+\hline
+0,001  & 0,8664 & 0,0000 & 0,0000 & 0,0000 \\
+\hline
+0,01   & 0,8664 & 0,0000 & 0,0000 & 0,0000 \\
+\hline
+0,1    & 0,8717 & 1,0000 & 0,0403 & 0,0774 \\
+\hline
+1      & 0,9677 & 0,9913 & 0,7651 & 0,8636 \\
+\hline
+10     & 0,9812 & 0,9923 & 0,8658 & 0,9247 \\
+\hline
+100    & \textbf{0,9821} & 0,9850 & \textbf{0,8792} & \textbf{0,9291} \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Grafikler}
+
+Şekil~\ref{fig:model_karsilastirma}'da dört modelin dört farklı metriğe göre karşılaştırması grup bar grafiği ile sunulmaktadır.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{grafikler/model_karsilastirma.png}
+\caption{Model performans karşılaştırma grafiği}
+\label{fig:model_karsilastirma}
+\end{figure}
+
+Şekil~\ref{fig:confusion}'da her bir model için karmaşıklık matrisleri (confusion matrix) verilmiştir. Karmaşıklık matrisi, modelin doğru ve yanlış sınıflandırmalarını görsel olarak sunar.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{grafikler/confusion_matrices.png}
+\caption{Karmaşıklık matrisleri}
+\label{fig:confusion}
+\end{figure}
+
+Şekil~\ref{fig:roc}'de modellerin ROC (Receiver Operating Characteristic) eğrileri karşılaştırılmıştır. ROC eğrisi, farklı eşik değerlerinde duyarlılık ile 1-özgüllük arasındaki ilişkiyi gösterir. AUC (Area Under Curve) değeri ne kadar yüksekse model o kadar başarılıdır.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth]{grafikler/roc_curves.png}
+\caption{ROC eğrileri}
+\label{fig:roc}
+\end{figure}
+
+\section{TARTIŞMA}
+
+Deneysel sonuçlar, SMS spam tespiti probleminde Doğrusal SVM'in en başarılı model olduğunu göstermektedir. SVM, \%98,39 doğruluk ve \%93,62 F1-skoru ile diğer modellere kıyasla belirgin bir üstünlük sağlamıştır. Bu sonuç, literatürdeki çalışmalarla \cite{almeida2011, gomez2006, shirani2013} tutarlıdır. SVM'in yüksek boyutlu metin verilerinde etkili olması, kısa mesajların sınıflandırılmasında başarılı sonuçlar vermesini sağlamaktadır.
+
+Naive Bayes ve Rastgele Orman modelleri \%100 kesinlik değerine ulaşarak hiçbir meşru mesajı spam olarak işaretlememiştir. Ancak, düşük duyarlılık değerleri nedeniyle spam mesajlarının önemli bir kısmını kaçırmışlardır. Bu durum, dengesiz veri setlerinde kesinlik-duyarlılık dengesinin önemini vurgulamaktadır. Spam tespiti gibi güvenlik odaklı uygulamalarda, duyarlılık değerinin yüksek olması (spam mesajlarını kaçırmamak) kesinlikten daha öncelikli olabilir.
+
+CountVectorizer'ın TF-IDF'e kıyasla çoğu modelde daha iyi performans göstermesi, SMS mesajlarının kısa olması nedeniyle kelime frekansı bilgisinin yeterli olduğunu düşündürmektedir. TF-IDF, nadir kelimelere daha yüksek ağırlık verirken, sık kelimeleri cezalandırır; ancak kısa metinlerde her kelimenin göreceli önemi daha belirgin olduğu için bu fark ortaya çıkmaktadır.
+
+Ön işleme karşılaştırmasında ise yalın temizlik yöntemi (Yöntem A), stop words kaldırma ve stemming işlemlerine kıyasla daha başarılı olmuştur. Bu durum, stop words kaldırma ve stemming işlemlerinin kısa mesajlarda anlam bütünlüğünü bozabileceğini göstermektedir. SMS mesajları zaten kısa olduğu için her kelime önemli bilgi taşımaktadır.

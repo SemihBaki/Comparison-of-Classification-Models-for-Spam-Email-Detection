@@ -1,0 +1,20 @@
+% kaynak başlığını tanımlar
+%fix spacing in bibliography, if any...
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% \let\oldbibitem\bibitem
+% \renewcommand{\bibitem}{\setlength{\itemsep}{0pt}\oldbibitem}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%The bibliography style declared is the IEEE format. If
+%you require a different style, see the document
+%bibstyles.pdf included in this package. This file,
+%hosted by the University of Vienna, shows several
+%bibliography styles and examples of in-text citation
+%and a references page.
+\bibliographystyle{IEEEtran}
+% \renewcommand{\bibname}{KAYNAKLAR} % Otomatik başlığı değiştir
+
+\phantomsection
+\addcontentsline{toc}{section}{KAYNAKLAR} % İçindekilere ekler
+\renewcommand{\refname}{\MakeUppercase{KAYNAKLAR}}
+
+\bibliography{referans}
